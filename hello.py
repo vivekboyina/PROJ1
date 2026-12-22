@@ -1,1 +1,1 @@
-print("Welcome to GIT")
+print("Pushed to GIT")
